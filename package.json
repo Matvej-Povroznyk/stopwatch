@@ -1,0 +1,25 @@
+{
+  "name": "stopwatch-(jsa8-14)",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /stopwatch/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matvej-Povroznyk/stopwatch.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Matvej-Povroznyk/stopwatch/issues"
+  },
+  "homepage": "https://github.com/Matvej-Povroznyk/stopwatch#readme",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  }
+}
