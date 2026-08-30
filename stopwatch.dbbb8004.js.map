@@ -1,0 +1,1 @@
+{"mappings":"ACAA,QAAQ,GAAG,CAAC","sources":["<anon>","src/js/index.js"],"sourcesContent":["console.log(`Parcel is working!`);\n\n//# sourceMappingURL=stopwatch.dbbb8004.js.map\n","console.log(`Parcel is working!`)\n"],"names":["console","log"],"version":3,"file":"stopwatch.dbbb8004.js.map"}
